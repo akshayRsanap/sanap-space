@@ -3,89 +3,153 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Sanap Space is Akshay Sanap's home for personal projects and experiments.">
-  <meta name="theme-color" content="#172a24">
-  <title>Sanap Space</title>
-  <style>
-    :root {
-      color-scheme: light;
-      background: #f7f4ed;
-      color: #172a24;
-      font-family: system-ui, sans-serif;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      display: flex;
-      flex-direction: column;
-      min-height: 100vh;
-      margin: 0;
-    }
-
-    .frame {
-      width: min(68rem, calc(100% - 3rem));
-      margin-inline: auto;
-    }
-
-    header,
-    footer {
-      padding-block: 1.25rem;
-      font-size: 0.875rem;
-    }
-
-    header {
-      border-bottom: 1px solid #cdd0c2;
-      font-weight: 650;
-    }
-
-    main {
-      display: grid;
-      flex: 1;
-      align-items: center;
-      padding-block: clamp(3rem, 10vw, 9rem);
-    }
-
-    .intro {
-      padding: clamp(1.5rem, 6vw, 5.5rem);
-      border-radius: 1.25rem;
-      background: #172a24;
-      color: #fbf6e9;
-    }
-
-    h1 {
-      margin: 0;
-      font-family: Georgia, serif;
-      font-size: clamp(2.7rem, 9vw, 7rem);
-      font-weight: 400;
-      line-height: 1.05;
-      letter-spacing: -0.045em;
-    }
-
-    p {
-      max-width: 30ch;
-      margin: 1.25rem 0 0;
-      color: #d8e4d6;
-      font-size: clamp(1rem, 2vw, 1.25rem);
-      line-height: 1.6;
-    }
-
-    footer {
-      border-top: 1px solid #cdd0c2;
-      color: #415851;
-    }
-  </style>
+  <meta name="theme-color" content="#161517">
+  <meta name="description" content="Akshay Sanap’s portfolio in consumer product management, growth, and fintech.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Akshay Sanap | Product Portfolio">
+  <meta property="og:description" content="Selected product work, career experience, and speaking.">
+  <meta property="og:url" content="https://akshayrsanap.github.io/sanap-space/">
+  <link rel="canonical" href="https://akshayrsanap.github.io/sanap-space/">
+  <link rel="stylesheet" href="./portfolio.css">
+  <title>Akshay Sanap | Product Portfolio</title>
 </head>
-<body>
-  <header class="frame">Akshay Sanap</header>
-  <main class="frame">
-    <section class="intro" aria-labelledby="page-title">
-      <h1 id="page-title">Sanap Space</h1>
-      <p>A home for my personal projects and experiments.</p>
-    </section>
-  </main>
-  <footer class="frame">Built by Akshay Sanap</footer>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-shell">
+    <aside class="profile">
+      <a class="brand" href="./" aria-label="Sanap Space home">
+        <span class="monogram" aria-hidden="true">as<span>.</span></span>
+        <span>Sanap Space</span>
+      </a>
+      <div class="profile-copy">
+        <p class="profile-name">Akshay Sanap</p>
+        <p>Senior Product Manager</p>
+      </div>
+      <nav aria-label="Portfolio">
+        <a href="#work">Selected work</a>
+        <a href="#experience">Experience</a>
+        <a href="#speaking">Speaking</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="profile-links" aria-label="Public profiles" role="group">
+        <a href="https://www.linkedin.com/in/akshay-sanap-/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/akshayRsanap">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" id="about" aria-labelledby="portfolio-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Product management <span aria-hidden="true">/</span> Growth &amp; fintech</p>
+          <h1 id="portfolio-title">Akshay<br>Sanap<span>.</span></h1>
+          <p class="hero-intro">I build and grow consumer products.</p>
+          <p class="hero-body">My work at Amazon Pay spans acquisition, activation, and retention across consumer lending. I use customer research and experiments to make onboarding, checkout, and everyday payments easier.</p>
+          <a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-outer"></div>
+          <div class="orbit orbit-middle"></div>
+          <div class="orbit orbit-inner"></div>
+          <span class="art-mark">+</span>
+          <span class="art-point art-point-top"></span>
+          <span class="art-point art-point-bottom"></span>
+          <div class="art-label">Product<br>Growth</div>
+        </div>
+      </section>
+
+      <dl class="highlights" aria-label="Career highlights">
+        <div><dt>Experience</dt><dd>9+ years<span>Across product and consulting</span></dd></div>
+        <div><dt>Product reach</dt><dd>10M+<span>Users across lending products</span></dd></div>
+        <div><dt>Education</dt><dd>MBA<span>Indian Institute of Management Mumbai</span></dd></div>
+      </dl>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="eyebrow">Amazon Pay &amp; marketplace lending</p>
+          <h2 id="work-title">Selected work<span>.</span></h2>
+        </div>
+        <div class="work-grid">
+          <article class="work-card work-card-primary">
+            <p class="card-label">Amazon Pay · Co-branded credit card</p>
+            <h3>Redesigning the cardholder journey</h3>
+            <p>I combined more than 50 customer interviews with support feedback to understand why cardholders disengaged. I used those findings to redesign the retention journey and ran A/B tests on application prefill and follow-up prompts to improve conversion.</p>
+          </article>
+          <article class="work-card">
+            <p class="card-label">Amazon Pay Later · Checkout</p>
+            <h3>Making checkout easier across merchants</h3>
+            <p>I simplified the payment flow, helped launch one-click checkout integrations, and investigated transaction failures. More customers completed checkout and used Pay Later on partner platforms.</p>
+          </article>
+          <article class="work-card">
+            <p class="card-label">Amazon · Small-business lending</p>
+            <h3>Scaling access to seller financing</h3>
+            <p>I led the go-to-market strategy for a marketplace lending program. We expanded coverage, reduced acquisition costs through funnel experiments, and automated parts of seller onboarding.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <h2 id="experience-title">Experience<span>.</span></h2>
+        </div>
+        <div class="timeline">
+          <details open>
+            <summary>
+              <span class="timeline-date">From Jul 2022</span>
+              <span><strong>Senior Product Manager</strong><span class="timeline-company">Amazon Pay · Credit &amp; Lending</span></span>
+              <span class="toggle" aria-hidden="true"></span>
+            </summary>
+            <p>Led growth strategy for consumer credit products, set team priorities, and partnered with engineering, design, analytics, and operations. Mentored product and program managers on experimentation and stakeholder management.</p>
+          </details>
+          <details>
+            <summary>
+              <span class="timeline-date">2021–2022</span>
+              <span><strong>Program Manager</strong><span class="timeline-company">Amazon · Marketplace Lending</span></span>
+              <span class="toggle" aria-hidden="true"></span>
+            </summary>
+            <p>Ran growth programs for small-business and consumer lending. Improved seller onboarding and used category-level experiments to find opportunities for adoption.</p>
+          </details>
+          <details>
+            <summary>
+              <span class="timeline-date">2019</span>
+              <span><strong>Consultant</strong><span class="timeline-company">KPMG India · IT Risk Advisory</span></span>
+              <span class="toggle" aria-hidden="true"></span>
+            </summary>
+            <p>Led a project team delivering vendor assessments for global banks and built a dashboard to help leadership track delivery and make decisions.</p>
+          </details>
+          <details>
+            <summary>
+              <span class="timeline-date">2016–2018</span>
+              <span><strong>Consultant</strong><span class="timeline-company">PwC India · Technology Consulting</span></span>
+              <span class="toggle" aria-hidden="true"></span>
+            </summary>
+            <p>Conducted product security assessments and helped banking, insurance, and technology clients implement governance and compliance frameworks.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section" id="speaking" aria-labelledby="speaking-title">
+        <div class="section-heading"><h2 id="speaking-title">Speaking<span>.</span></h2></div>
+        <article class="speaking-card">
+          <p class="card-label">Panelist <span aria-hidden="true">/</span> <time datetime="2026-02">February 2026</time></p>
+          <h3>Mint CXO Roundtable</h3>
+          <p>I shared perspectives on product and growth from my work in consumer lending.</p>
+        </article>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <h2 id="contact-title">Let’s connect<span>.</span></h2>
+          <p>Get in touch about product growth, fintech, or speaking.</p>
+        </div>
+        <a class="button" href="https://www.linkedin.com/in/akshay-sanap-/">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <footer>
+        <span>Akshay Sanap · Sanap Space</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </footer>
+    </main>
+  </div>
 </body>
 </html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sanap Space is Akshay Sanap's home for personal projects and experiments.">
+  <meta name="theme-color" content="#172a24">
+  <title>Sanap Space</title>
+  <style>
+    :root {
+      color-scheme: light;
+      background: #f7f4ed;
+      color: #172a24;
+      font-family: system-ui, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .frame {
+      width: min(68rem, calc(100% - 3rem));
+      margin-inline: auto;
+    }
+
+    header,
+    footer {
+      padding-block: 1.25rem;
+      font-size: 0.875rem;
+    }
+
+    header {
+      border-bottom: 1px solid #cdd0c2;
+      font-weight: 650;
+    }
+
+    main {
+      display: grid;
+      flex: 1;
+      align-items: center;
+      padding-block: clamp(3rem, 10vw, 9rem);
+    }
+
+    .intro {
+      padding: clamp(1.5rem, 6vw, 5.5rem);
+      border-radius: 1.25rem;
+      background: #172a24;
+      color: #fbf6e9;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: clamp(2.7rem, 9vw, 7rem);
+      font-weight: 400;
+      line-height: 1.05;
+      letter-spacing: -0.045em;
+    }
+
+    p {
+      max-width: 30ch;
+      margin: 1.25rem 0 0;
+      color: #d8e4d6;
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      line-height: 1.6;
+    }
+
+    footer {
+      border-top: 1px solid #cdd0c2;
+      color: #415851;
+    }
+  </style>
+</head>
+<body>
+  <header class="frame">Akshay Sanap</header>
+  <main class="frame">
+    <section class="intro" aria-labelledby="page-title">
+      <h1 id="page-title">Sanap Space</h1>
+      <p>A home for my personal projects and experiments.</p>
+    </section>
+  </main>
+  <footer class="frame">Built by Akshay Sanap</footer>
+</body>
+</html>

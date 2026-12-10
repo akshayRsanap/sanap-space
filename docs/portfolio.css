@@ -329,7 +329,7 @@ h3 {
   line-height: 1.12;
 }
 
-.work-card p:last-child, .speaking-card p:last-child, .timeline details p {
+.work-card p:last-child, .speaking-card > p:not(.card-label), .timeline details p {
   max-width: 68ch;
   margin-bottom: 0;
   color: var(--muted);
@@ -373,6 +373,18 @@ details[open] .toggle { transform: rotate(225deg); }
 .timeline details p { margin: .25rem 1.4rem .6rem 9.1rem; }
 
 .speaking-card { border-left: 3px solid var(--lavender); }
+
+.speaking-card > p + p { margin-top: .75rem; }
+
+.speaking-source {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem 1rem;
+  margin-top: 1.25rem;
+  color: var(--muted);
+  font-size: .83rem;
+}
 
 .contact {
   display: flex;
